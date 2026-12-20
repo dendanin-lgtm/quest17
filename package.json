@@ -1,0 +1,7 @@
+{
+  "name":"quest17-reading",
+  "version":"2.0.0",
+  "private":true,
+  "scripts":{"dev":"node serve.mjs","start":"node serve.mjs","build":"node build.mjs","preview":"node serve.mjs dist","test":"node test.cjs && node flow-test.cjs"},
+  "engines":{"node":">=18"}
+}
